@@ -19,12 +19,12 @@ ZOMBIES:<br/>
 Everything weapon related.
 
 ## Unlock Parts
-[0] - Unused.
-[1] - Primary Attack.
-[2] - Secondary Attack.
-[3] - Unused.
-[4] - Ability 1.
-[5] - Ability 2.
-[6] - Ability 3.
-[7] - Unused.
+[0] - Unused.<br/>
+[1] - Primary Attack.<br/>
+[2] - Secondary Attack.<br/>
+[3] - Unused.<br/>
+[4] - Ability 1.<br/>
+[5] - Ability 2.<br/>
+[6] - Ability 3.<br/>
+[7] - Unused.<br/>
 [8] - Unused.
