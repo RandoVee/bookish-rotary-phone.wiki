@@ -19,6 +19,7 @@ ZOMBIES:<br/>
 Everything weapon related.
 
 ## Unlock Parts
+Anything can be placed anywhere, as long as its something the character would already normally use.
 [0] - Unused.<br/>
 [1] - Primary Attack.<br/>
 [2] - Secondary Attack.<br/>
