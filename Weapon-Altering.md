@@ -9,10 +9,16 @@ RootedWeapon [Bool] - Used for rooted abilities. (EX: gatling, sunbeam)<br/>
 BurrowedWeapon [Bool] - Used for Burrow.<br/>
 HealerWeapon [Bool] - Used for Heal Beam.
 
-## WeaponFiring
+## WeaponFiring/PrimaryFire
 Most things will be found here
 
 UnlimitedAmmoForAI [Bool] - Do AI have unlimited ammo with this weapon?
+
+### Shot
+
+SpawnDelay [Int] - Adds X amount of time before firing after being inputted.<br/>
+NumberOfBulletsPerShot [Int] - Shoots that amount of bullets when the player clicks, like a burst.<br/>
+NumberOfBulletsPerBurst [Int] - Shoots that amount of bullets when the gun shoots 1 bullet, like bullet stacking.
 
 ### FireLogic
 
@@ -24,9 +30,6 @@ ReloadTime [Float] - Amount of time spent reloading.
 MagazineCapacity [Int] - Ammo Count.<br/>
 AutoReplenishMagazine [Bool] - Broken, likely left over.
 
-### Shot
-
-NumberOfBulletsPerShot [Int] - Shoots that amount of bullets when the player clicks, like a burst.
 
 ### Overheat
 
